@@ -6,6 +6,7 @@
 // a la voix seule et au bruit seul, et mesurer exactement ce que chacun perd.
 #pragma once
 #include <array>
+#include <cstddef>
 
 namespace lncleaner {
 
